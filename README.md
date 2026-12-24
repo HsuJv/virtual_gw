@@ -54,3 +54,7 @@ cargo build --release
     "ca_file": "/path/to/your/ca/cert"
 }
 ```
+
+## License
+
+New releases of this project are licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE). This is a source-available license, not an OSI-approved open source license. Versions previously released under the MIT License retain their original license terms.
